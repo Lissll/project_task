@@ -57,47 +57,19 @@ export const SITE_CONTENT = {
     description: 'Withdraw and transfer money online through our application',
     mapAlt: 'Карта мира с отмеченными точками международных переводов',
   },
-
+  
+  
   news: {
     title: 'Current news from the world of finance',
     description:
-      'We update the news feed every 15 minutes. You can learn more by clicking on the news you are interested in.',
+        'Latest business news. Click on a card to read the full article.',
     ariaLabel: 'Новости финансового мира',
+    loading: 'Загружаем новости...',
+    error: 'Не удалось загрузить новости. Попробуйте позже.',
     previous: 'Предыдущие новости',
     next: 'Следующие новости',
-    items: [
-      {
-        image: '/demo1.jpg',
-        alt: 'Золотая монета Ethereum',
-        title:
-          'Ethereum just pulled off its final test run ahead of one of the most important events in crypto - CNBC',
-        description:
-          'Ethereum is moving closer to adopting a proof-of-stake model for its network, which is less energy intensive.',
-      },
-      {
-        image: '/demo2.jpg',
-        alt: 'Джим Крамер в студии CNBC',
-        title:
-          "Jim Cramer explains what Wednesday's market action reveals about the state of inflation - CNBC Television",
-        description:
-          'The “Mad Money” host gave his take on what the market action on Wednesday suggests about inflation’s outlook.',
-      },
-      {
-        image: '/demo3.jpg',
-        alt: 'Трейдер на фондовом рынке',
-        title: "Dow futures tick higher after Wednesday's market rally - CNBC",
-        description:
-          'Dow futures inched higher in overnight trading after all the major averages posted sharp gains on the day.',
-      },
-      {
-        image: '/demo4.jpg',
-        alt: 'Золотые монеты Bitcoin',
-        title: "Bitcoin 'Might Rally Significantly'",
-        description:
-          'Major coins rallied on the market as investors watched the latest changes in digital assets.',
-      },
-    ],
-  },
+  },  
+
 
   newsletter: {
     eyebrow: 'Support',
@@ -136,7 +108,4 @@ export const SITE_CONTENT = {
 } as const;
 
 export const CURRENCY_CODES = SITE_CONTENT.currency.currencies;
-
-export const NEWS_ITEMS = SITE_CONTENT.news.items;
-
 export type Direction = -1 | 1;
